@@ -1,0 +1,6 @@
+model,best_params,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+HistGradientBoosting,"{""clf__learning_rate"": 0.05, ""clf__max_iter"": 100, ""clf__max_leaf_nodes"": 31}",0.5010,0.490863,0.466995,0.466816,0.494564
+Random Forest,"{""clf__max_depth"": null, ""clf__min_samples_leaf"": 1, ""clf__n_estimators"": 100}",0.4722,0.458818,0.438097,0.435699,0.463616
+Decision Tree,"{""clf__max_depth"": 10, ""clf__min_samples_leaf"": 1}",0.4876,0.469689,0.449066,0.434015,0.464163
+Logistic Regression,"{""clf__C"": 1, ""clf__class_weight"": ""balanced""}",0.4214,0.411451,0.413492,0.392237,0.409280
+Dummy Classifier,{},0.1200,0.012000,0.100000,0.021429,0.025714
